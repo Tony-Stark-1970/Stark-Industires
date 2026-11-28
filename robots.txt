@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://stark-industries-ny2012.david-craigl-8077.chatgpt.site/sitemap.xml

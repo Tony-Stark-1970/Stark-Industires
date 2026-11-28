@@ -1,0 +1,20 @@
+STARK INDUSTRIES — CORPORATE ARCHIVES, 2023
+
+Open index.html in any modern browser to read the public site offline. Photography, fonts, search and navigation are included. The setting runs from Howard’s wartime leadership to the return of the missing in 2023. The film companion is linked from Site credits.
+
+Hosted site
+https://stark-industries-ny2012.david-craigl-8077.chatgpt.site
+
+Private staff entrance
+https://stark-industries-ny2012.david-craigl-8077.chatgpt.site/records/staff
+Open that address in your browser and sign in with the ChatGPT account that owns this Site. The editorial desk lists the current edition and lets you review the published records. It requires the hosted Sites identity gateway. Opening the downloaded HTML gives you the public edition.
+
+Editing
+Edit source/collection.py for archive entries and homepage features. Edit source/build.py for layouts. Run python source/build.py from the extracted folder to regenerate the public pages. Edit app.js and styles.css directly. To generate the server build run python source/package_worker.py. It writes source/dist/server/index.js and requires no third-party packages.
+
+Hosting
+For static hosting, upload the public HTML, assets, JS, CSS, robots.txt and sitemap.xml. Keep the source directory and this installation file offline.
+For a Sites Worker deployment, protect the origin with the Sites identity gateway and configure STARK_STAFF_OWNER as a runtime secret containing the intended owner's account email. Only that gateway may supply the reserved oai-authenticated-user-id and oai-authenticated-user-email headers. Use a server module behind a trusted identity provider if porting staff access to another host. Do not deploy the server build as a public static asset.
+The current domain is used for canonical URLs, image previews and the sitemap. Update ORIGIN in source/build.py for a new domain and rebuild.
+
+Original illustrative artwork, film references and the scope of the edition are documented in Site credits. Fonts are licensed under the included notices in assets.
